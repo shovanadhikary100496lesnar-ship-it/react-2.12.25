@@ -1,0 +1,77 @@
+export default function Home() {
+  return (
+    <div className="min-h-screen bg-slate-950 text-slate-50 flex items-center justify-center">
+      <div className="max-w-3xl w-full px-4 py-10">
+        {/* Top badge */}
+        <div className="flex justify-center mb-6">
+          <span className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-900/60 px-4 py-1 text-xs uppercase tracking-[0.2em]">
+            <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
+            Tailwind Demo
+          </span>
+        </div>
+
+        {/* Hero section */}
+        <div className="text-center mb-10">
+          <h1 className="text-3xl md:text-5xl font-bold leading-tight bg-gradient-to-r from-emerald-400 via-cyan-400 to-blue-500 bg-clip-text text-transparent animate-[pulse_3s_ease-in-out_infinite]">
+            ছোট একটা সুন্দর Landing Page
+          </h1>
+          <p className="mt-4 text-sm md:text-base text-slate-300">
+            Tailwind CSS ব্যবহার করে simple কিন্তু modern design, আর একটু subtle animation —
+            practice করার জন্য perfect।
+          </p>
+
+          <button
+            className="mt-6 inline-flex items-center gap-2 rounded-xl bg-emerald-500 px-6 py-2.5 text-sm font-semibold text-slate-950 shadow-lg shadow-emerald-500/30
+                       hover:bg-emerald-400 hover:scale-[1.03] active:scale-95 transition-all duration-200"
+          >
+            শুরু করি 😎
+            <span className="inline-block animate-bounce">⬇</span>
+          </button>
+        </div>
+
+        {/* Cards section */}
+        <div className="grid gap-4 md:grid-cols-3">
+          <div className="group rounded-2xl border border-slate-800 bg-slate-900/60 p-4 backdrop-blur 
+                          hover:border-emerald-400 hover:-translate-y-1 transition-all duration-200">
+            <div className="h-10 w-10 mb-3 rounded-xl bg-emerald-500/15 flex items-center justify-center 
+                            group-hover:scale-110 transition-transform">
+              <span className="text-xl">⚡</span>
+            </div>
+            <h2 className="font-semibold mb-1">Fast Setup</h2>
+            <p className="text-xs text-slate-300">
+              Tailwind দিয়ে খুব দ্রুতই responsive UI বানানো যায়।
+            </p>
+          </div>
+
+          <div className="group rounded-2xl border border-slate-800 bg-slate-900/60 p-4 backdrop-blur 
+                          hover:border-cyan-400 hover:-translate-y-1 transition-all duration-200">
+            <div className="h-10 w-10 mb-3 rounded-xl bg-cyan-500/15 flex items-center justify-center 
+                            group-hover:scale-110 transition-transform">
+              <span className="text-xl">🎨</span>
+            </div>
+            <h2 className="font-semibold mb-1">Modern Design</h2>
+            <p className="text-xs text-slate-300">
+              Utility class use করে easily modern look create করা যায়।
+            </p>
+          </div>
+
+          <div className="group rounded-2xl border border-slate-800 bg-slate-900/60 p-4 backdrop-blur 
+                          hover:border-purple-400 hover:-translate-y-1 transition-all duration-200">
+            <div className="h-10 w-10 mb-3 rounded-xl bg-purple-500/15 flex items-center justify-center 
+                            group-hover:scale-110 transition-transform">
+              <span className="text-xl">✨</span>
+            </div>
+            <h2 className="font-semibold mb-1">Smooth Animation</h2>
+            <p className="text-xs text-slate-300">
+              Tailwind এর animation + transition দিয়ে smooth effect।
+            </p>
+          </div>
+        </div>
+
+        <p className="mt-8 text-center text-[11px] text-slate-500">
+          এই পেজটা শুধু practice/demo — চাইলে এখান থেকে পূর্ণ প্রজেক্ট বানিয়ে ফেলতে পারো।
+        </p>
+      </div>
+    </div>
+  );
+}
